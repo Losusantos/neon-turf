@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #06060e;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Courier New', monospace;
+  /* モバイル: プルリフレッシュ・ダブルタップズーム・長押し選択を抑止 */
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+#game {
+  touch-action: none;
+}
+
+.hint {
+  max-width: calc(100vw - 24px);
+  text-align: center;
+}
+
+.hint {
+  color: #4a5578;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
